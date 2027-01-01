@@ -58,11 +58,11 @@
     "check": "npm run typecheck && npm run test:coverage"
   },
   "devDependencies": {
-    "@playwright/test": "^1.62.1",
-    "@types/three": "^0.165.0",
+    "@playwright/test": "^1.66.1",
+    "@types/three": "^0.188.0",
     "esbuild": "^0.28.2",
-    "three": "^0.185.1",
-    "typescript": "^7.0.2"
+    "three": "^0.188.0",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "three": "^0.165.0 || ^0.185.1"
